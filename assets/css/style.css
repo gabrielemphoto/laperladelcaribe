@@ -5584,3 +5584,107 @@ html, body, #__nuxt, #app, .hl-wrapper, .bgCover, #preview-container {
     -webkit-overflow-scrolling: touch !important;
   }
 }
+
+/* ================= AVISO LEGAL Y TITULARIDAD DEL DOMINIO ================= */
+.legal-notice-section {
+  padding: 4.5rem 0;
+  position: relative;
+  z-index: 2;
+}
+
+.legal-notice-card {
+  padding: 2.75rem;
+  border-radius: var(--radius-lg);
+  border: 1px solid rgba(212, 160, 23, 0.35);
+  background: linear-gradient(145deg, rgba(13, 23, 38, 0.92), rgba(6, 9, 14, 0.96));
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.55);
+}
+
+.legal-notice-header {
+  text-align: center;
+  max-width: 780px;
+  margin: 0 auto 2.25rem auto;
+}
+
+.legal-notice-title {
+  font-family: var(--font-serif);
+  font-size: clamp(1.75rem, 3vw, 2.45rem);
+  color: var(--c-white);
+  margin-bottom: 0.75rem;
+  line-height: 1.25;
+}
+
+.legal-notice-subtitle {
+  color: var(--c-text-muted);
+  font-size: 0.95rem;
+  line-height: 1.65;
+}
+
+.legal-notice-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.15rem;
+  margin-bottom: 2.25rem;
+}
+
+.legal-data-box {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(212, 160, 23, 0.22);
+  border-radius: var(--radius-md);
+  padding: 1.15rem 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.legal-data-label {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  color: var(--c-gold-warm);
+  font-weight: 600;
+}
+
+.legal-data-value {
+  font-size: 0.96rem;
+  color: var(--c-white);
+  font-weight: 600;
+  word-break: break-word;
+}
+
+.legal-data-value a {
+  color: var(--c-gold-light);
+  text-decoration: underline;
+}
+
+.legal-notice-clauses {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.35rem;
+  padding-top: 1.75rem;
+  border-top: 1px solid rgba(248, 233, 201, 0.12);
+}
+
+.legal-clause h4 {
+  font-family: var(--font-serif);
+  font-size: 1.05rem;
+  color: var(--c-gold-light);
+  margin-bottom: 0.55rem;
+}
+
+.legal-clause p {
+  font-size: 0.85rem;
+  color: var(--c-text-muted);
+  line-height: 1.65;
+}
+
+@media (max-width: 960px) {
+  .legal-notice-grid,
+  .legal-notice-clauses {
+    grid-template-columns: 1fr;
+  }
+
+  .legal-notice-card {
+    padding: 1.65rem 1.25rem;
+  }
+}
